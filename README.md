@@ -38,10 +38,10 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
 {
   "title": "Episode",
   "link": "https://www.producthunt.com/products/episode-2",
-  "updated": "2026-11-30T12:23:40-08:00",
+  "updated": "2026-11-30T12:26:49-08:00",
   "summary": "",
   "_sourceUrl": "https://www.producthunt.com/feed",
-  "_extractedAt": "2026-11-30T20:26:14.972Z"
+  "_extractedAt": "2026-11-30T20:27:14.923Z"
 }
 ```
 
