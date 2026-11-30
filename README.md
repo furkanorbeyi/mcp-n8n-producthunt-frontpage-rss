@@ -36,12 +36,12 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
 ## 3. Sample Live JSON Output
 ```json
 {
-  "title": "AEOsome",
-  "link": "https://www.producthunt.com/products/aeosome",
-  "updated": "2026-11-30T10:58:49-08:00",
+  "title": "DeskFit",
+  "link": "https://www.producthunt.com/products/deskfit",
+  "updated": "2026-11-30T10:55:06-08:00",
   "summary": "",
   "_sourceUrl": "https://www.producthunt.com/feed",
-  "_extractedAt": "2026-11-30T19:00:01.611Z"
+  "_extractedAt": "2026-11-30T19:01:02.022Z"
 }
 ```
 
