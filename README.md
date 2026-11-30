@@ -36,12 +36,12 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
 ## 3. Sample Live JSON Output
 ```json
 {
-  "title": "Parallel AI for Google Ads",
-  "link": "https://www.producthunt.com/products/parallel-4",
-  "updated": "2026-11-30T11:01:02-08:00",
+  "title": "Episode",
+  "link": "https://www.producthunt.com/products/episode-2",
+  "updated": "2026-11-30T12:23:40-08:00",
   "summary": "",
   "_sourceUrl": "https://www.producthunt.com/feed",
-  "_extractedAt": "2026-11-30T20:25:14.810Z"
+  "_extractedAt": "2026-11-30T20:26:14.972Z"
 }
 ```
 
